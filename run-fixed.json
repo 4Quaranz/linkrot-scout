@@ -1,0 +1,12 @@
+{
+  "mode": "fixed",
+  "urls_found": 5,
+  "tool_calls": 5,
+  "input_tokens": 1313,
+  "output_tokens": 643,
+  "model_calls": 2,
+  "report": "# Linkrot Scout Audit Report\n\n| URL | Status | Classification |\n|-----|--------|----------------|\n| https://docs.sentry.io/platforms/python/agent-tracing/ | 200 OK | Alive |\n| https://dev.to/challenges/sentry-2026-12-02 | 200 OK | Alive |\n| https://httpbin.org/redirect-to?url=https://example.com/ | 200 OK (final: https://example.com/) | Redirected |\n| https://httpbin.org/status/404 | 404 Not Found | Broken |\n| https://www.python.org/ | 200 OK | Alive |\n\n## Summary\n- **Alive:** 3 links\n- **Redirected:** 1 link (httpbin redirect → example.com)\n- **Broken:** 1 link (httpbin 404 endpoint)",
+  "wall_seconds": 12.63,
+  "conversation_id": "da0fc71b1d6b4669961021911e085cc6",
+  "traces_sent_to": "local"
+}

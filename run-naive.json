@@ -1,0 +1,12 @@
+{
+  "mode": "naive",
+  "urls_found": 7,
+  "tool_calls": 7,
+  "input_tokens": 9555,
+  "output_tokens": 1000,
+  "model_calls": 2,
+  "report": "Linkrot Audit Report\n\n| URL | Status | Final URL | Result |\n|-----|--------|-----------|--------|\n| https://docs.sentry.io/platforms/python/agent-tracing/ | 200 | https://docs.sentry.io/platforms/python/agent-tracing/ | alive |\n| https://docs.sentry.io/platforms/python/agent-tracing/ | 200 | https://docs.sentry.io/platforms/python/agent-tracing/ | alive |\n| https://dev.to/challenges/sentry-2026-12-02 | 200 | https://dev.to/challenges/sentry-2026-12-02 | alive |\n| https://httpbin.org/redirect-to?url=https://example.com/ | 200 | https://example.com/ | redirected |\n| https://httpbin.org/status/404 | 404 | — | broken |\n| https://www.python.org/ | 200 | https://www.python.org/ | alive |\n| https://www.python.org/ | 200 | https://www.python.org/ | alive |\n\n**Summary:** 6 alive, 1 redirected, 1 broken. Two entries are exact duplicates. The only broken link is `https://httpbin.org/status/404` (returns HTTP 404). The `httpbin.org/redirect-to` link successfully redirects to `example.com`.",
+  "wall_seconds": 18.82,
+  "conversation_id": "c49b33e0b51f43a5931e3120c302ff1c",
+  "traces_sent_to": "local"
+}
